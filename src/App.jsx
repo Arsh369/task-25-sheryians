@@ -1,10 +1,10 @@
 import React from 'react'
-import CardForm from './components/CardForm'
+import Card from './components/Card'
 
 const App = () => {
   return (
     <div className='p-10'>
-      <CardForm />
+      <Card />
     </div>
   )
 }
