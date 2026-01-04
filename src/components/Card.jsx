@@ -73,7 +73,7 @@ const CardForm = () => {
         {allUser.map((elem, idx) => (
           <div key={idx} className="bg-white lg:w-88 md:w-80 md:flex sm:w-40 p-3 m-5 rounded-xl flex flex-col items-center gap-2">
             <img
-              className="h-20 w-20 rounded-full"
+              className="h-20 w-20 rounded-full object-cover"
               src={elem.userUrl}
               alt="img"
             />
